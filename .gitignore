@@ -7,3 +7,13 @@ coverage/
 .env*
 !.env.example
 
+
+# Local database backups and student data
+*.dump
+local_id_numbers.csv
+local_identity_fingerprints*.csv
+local_registrations*.csv
+supabase_approved_*.csv
+supabase_emis_*.csv
+supabase_identity_fingerprints*.csv
+supabase_registrations*.csv
